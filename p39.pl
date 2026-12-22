@@ -1,3 +1,5 @@
+:- module(p39, [primes_in_range/3]).
+
 :- use_module(p31).
 
 primes_in_range(LowerBound, UpperBound, []) :-
