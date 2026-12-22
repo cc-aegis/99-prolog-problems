@@ -1,3 +1,5 @@
+:- module(p36, [prime_factors_mult/2]).
+
 :- use_module(p35).
 
 rle([], []) :- !.
