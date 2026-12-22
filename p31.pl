@@ -1,3 +1,5 @@
+:- module(p31, [is_prime/1]).
+
 is_prime(N) :-
   1 < N,
   \+ divisor_in_range(N, 2, floor(sqrt(N))).
