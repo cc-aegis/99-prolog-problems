@@ -1,3 +1,5 @@
+:- module(p40, [goldbach/2]).
+
 :- use_module(p39).
 
 goldbach(N, [X, Y]) :-
