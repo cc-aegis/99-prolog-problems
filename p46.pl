@@ -1,3 +1,5 @@
+:- module(p46, [and/2, or/2, nand/2, nor/2, impl/2, equ/2, (table)/3]).
+
 and(X, Y) :-
   X,
   Y.
