@@ -1,3 +1,5 @@
+:- module(p56, [symmetric/1]).
+
 symmetric(nil) :- !.
 symmetric(t(_, Lhs, Rhs)) :-
   mirror(Lhs, Rhs).
