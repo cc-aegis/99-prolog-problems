@@ -1,3 +1,5 @@
+:- module(p55, [cbal_tree/2]).
+
 cbal_tree(0, nil) :- !.
 cbal_tree(N, t(x, Lhs, Rhs)) :-
   D is N - 1,
